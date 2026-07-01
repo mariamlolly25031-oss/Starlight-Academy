@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starlight Academy | Programs</title>
+    <link rel="stylesheet" href="./output.css">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+</head>
+<body>
+
+    <!-- NAVBAR -->
+<nav class="fixed top-0 left-0 z-50 w-full border-b border-slate-200 bg-white/90 backdrop-blur-md">
+  
+  <div class="max-w-7xl flex flex-wrap items-center justify-between mx-auto px-6 py-4 md:px-8">
+
+    <!-- Logo -->
+    <a href="../index.html" class="flex items-center gap-3">
+
+      <div class="w-9 h-9 rounded-xl bg-emerald-700 flex items-center justify-center shadow-lg shadow-emerald-200">
+        <span class="text-white font-bold text-sm">S</span>
+      </div>
+
+      <span class="text-xl md:text-2xl font-bold font-serif text-slate-900 whitespace-nowrap">
+        Starlight Academy
+      </span>
+
+    </a>
+
+    <!-- Right Side -->
+    <div class="flex items-center gap-3 md:order-2">
+
+      <!-- Portal Button -->
+      <button
+        type="button"
+        class="hidden md:block bg-emerald-700 hover:bg-emerald-800 text-white px-5 py-2.5 rounded-xl font-semibold transition-all duration-300 shadow-lg shadow-emerald-100"><a href="./SRC/portal.html">Portal Login</a>
+      </button>
+
+      <!-- Hamburger -->
+      <button
+        data-collapse-toggle="navbar-sticky"
+        type="button"
+        class="inline-flex items-center justify-center w-10 h-10 lg:hidden text-slate-700 rounded-xl hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-emerald-300"
+        aria-controls="navbar-sticky" aria-expanded="false">
+
+        <span class="sr-only">Open main menu</span>
+
+        <svg
+          class="w-7 h-7"
+          aria-hidden="true"
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24">
+          <path
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-width="2"
+            d="M5 7h14M5 12h14M5 17h14"/>
+        </svg>
+
+      </button>
+
+    </div>
+
+    <!-- Nav Links -->
+    <div
+      class="items-center justify-between hidden w-full lg:flex lg:w-auto lg:order-1"
+      id="navbar-sticky">
+
+      <ul
+        class="flex flex-col p-4 mt-4 font-medium border border-slate-200 rounded-3xl bg-white  lg:shadow-none lg:flex-row lg:items-center lg:gap-10 lg:p-0 lg:mt-0 lg:border-0 lg:bg-transparent">
+
+        <li>
+          <a
+            href="../index.html"
+            class="block py-2 px-3 text-slate-600 hover:text-emerald-700 font-semibold lg:p-0" aria-current="page">
+            Home
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="./programs.html"
+            class="block py-2 px-3 text-emerald-700 transition-colors lg:p-0">
+            Programs
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="./admissions.html"
+            class="block py-2 px-3 text-slate-600 hover:text-emerald-700 transition-colors lg:p-0">
+            Admissions
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="./campus.html"
+            class="block py-2 px-3 text-slate-600 hover:text-emerald-700 transition-colors lg:p-0">
+            Campus Life
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
+
+</nav>
+
+<!--PROGRAMS HERO  -->
+<section class="relative overflow-hidden pt-28 pb-20 bg-linear-to-br from-slate-100 to-emerald-400 via-white">
+    <div class="max-w-7xl mx-auto px-6 md:px-8 relative z-10">
+        <!-- hero -->
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+            <!-- Left content -->
+            <div>
+                <span class="rounded-full inline-block px-4 py-1.5 text-sm text-emerald-800 font-extrabold uppercase bg-emerald-300 tracking-wide">Curriculum 2026</span>
+                <h1 class="text-5xl font-bold text-slate-900 leading-tight">Programs Designed For <span class="text-emerald-700 font-sans italic"> Future Innovators</span> & Global Leaders</h1>
+                <p class="mt-5 text-lg leading-relaxed text-slate-600">At Starlight Academy, we don't just follow standards—we set them. Our programs bridge the gap between classical wisdom and the technological frontiers of tomorrow through innovation, STEM education and global leadership.</p>
+
+                <!-- buttons -->
+                <div class="flex flex-wrap gap-5 mt-10">
+
+                    <a href="#programs"
+                    class="bg-emerald-700 hover:bg-emerald-800 text-white px-8 py-4 rounded-2xl font-semibold transition-all duration-300 shadow-xl shadow-emerald-200">         
+                      Explore Programs </a>
+
+                    <a href="#"
+                    class="border-2 border-slate-300 hover:border-emerald-700 hover:text-emerald-700 px-8 py-4 rounded-2xl font-semibold transition-all duration-300"> Apply Now</a>
+                </div>
+            </div>
+
+            <!-- RIGHT CONTENT -->
+            <div class="relative">
+                <!-- images -->
+                <div class="rounded-[40px] overflow-hidden shadow-2xl border-4 border-white">
+                    <img
+                    src=""
+                    alt=""
+                    class="w-full h-auto object-cover">
+                </div>
+                <!-- floating cards -->
+                <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-3xl shadow-2xl hidden sm:block">
+
+                    <h3 class="text-4xl font-bold text-emerald-700">
+                      40+
+                    </h3>
+                    <p class="text-slate-500 mt-2 font-medium">
+                      Specialized Programs
+                    </p>
+                </div>
+                <div class="absolute top-6 right-6 bg-white px-5 py-4 rounded-2xl shadow-xl hidden md:block">
+
+                    <p class="text-sm text-slate-500 mb-1">
+                      Student Success
+                    </p>
+                    <h3 class="text-2xl font-bold text-slate-900">
+                      98%
+                    </h3>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROGRAMS GRID SECTION -->
+<section class="py-24 bg-slate-50">
+
+  <div class="max-w-7xl mx-auto px-6 md:px-8">
+
+    <!-- SECTION HEADER -->
+    <div class="max-w-3xl mb-16">
+
+      <p class="uppercase tracking-[0.3em] text-emerald-700 font-bold text-sm mb-5">
+        Academic Excellence
+      </p>
+
+      <h2 class="text-4xl md:text-6xl font-bold text-slate-900 leading-tight">
+        Explore Our
+        <span class="text-emerald-700 italic">
+          Signature Programs
+        </span>
+      </h2>
+
+      <p class="mt-8 text-lg leading-relaxed text-slate-700">
+        Every program at Starlight Academy is designed to combine
+        innovation, leadership, creativity and real-world learning
+        experiences for future global impact.
+      </p>
+
+    </div>
+
+    <!-- FILTER BUTTONS -->
+    <div class="flex flex-wrap gap-4 mb-14">
+
+      <button class="bg-emerald-700 text-white px-6 py-3 rounded-full font-semibold shadow-lg shadow-emerald-100">
+        All Programs
+      </button>
+
+      <button class="bg-white border border-slate-200 hover:border-emerald-600 hover:text-emerald-700 transition-all px-6 py-3 rounded-full font-semibold">
+        STEM
+      </button>
+
+      <button class="bg-white border border-slate-200 hover:border-emerald-600 hover:text-emerald-700 transition-all px-6 py-3 rounded-full font-semibold">
+        Arts
+      </button>
+
+      <button class="bg-white border border-slate-200 hover:border-emerald-600 hover:text-emerald-700 transition-all px-6 py-3 rounded-full font-semibold">
+        Leadership
+      </button>
+
+      <button class="bg-white border border-slate-200 hover:border-emerald-600 hover:text-emerald-700 transition-all px-6 py-3 rounded-full font-semibold">
+        Languages
+      </button>
+
+    </div>
+
+    <!-- GRID -->
+    <div class="grid lg:grid-cols-3 gap-8">
+
+      <!-- LARGE FEATURED CARD -->
+      <div class="lg:col-span-2 relative overflow-hidden rounded-[2.5rem] bg-slate-900 text-white p-10 md:p-14 group min-h-162.5 flex flex-col justify-between">
+
+        <!-- IMAGE -->
+        <img
+          src=""
+          alt=""
+          class="absolute inset-0 w-full h-full object-cover opacity-30 group-hover:scale-105 transition duration-700"
+        >
+        <!-- CONTENT -->
+        <div class="relative z-10">
+
+          <span class="bg-emerald-600 text-white text-sm font-bold px-5 py-2 rounded-full">
+            Featured Program
+          </span>
+
+          <h3 class="mt-8 text-4xl md:text-5xl font-bold leading-tight">
+            STEM & Artificial Intelligence
+          </h3>
+
+          <p class="mt-8 text-lg text-slate-200 leading-relaxed max-w-2xl">
+            Students explore robotics, machine learning, engineering,
+            coding and advanced digital innovation through immersive,
+            hands-on laboratory experiences.
+          </p>
+
+        </div>
+
+        <!-- BOTTOM -->
+        <div class="relative z-10 flex flex-wrap gap-10 mt-12">
+
+          <div>
+            <h4 class="text-3xl font-bold">12+</h4>
+            <p class="text-slate-300 mt-1">
+              Innovation Labs
+            </p>
+          </div>
+
+          <div>
+            <h4 class="text-3xl font-bold">95%</h4>
+            <p class="text-slate-300 mt-1">
+              Project Success
+            </p>
+          </div>
+
+          <div>
+            <h4 class="text-3xl font-bold">24/7</h4>
+            <p class="text-slate-300 mt-1">
+              Digital Access
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- SIDE CARDS -->
+      <div class="space-y-8">
+
+        <!-- CARD 1 -->
+        <div class="bg-white p-8 rounded-4xl border border-slate-200 hover:shadow-2xl hover:-translate-y-1 transition-all duration-500 group">
+
+          <div class="w-14 h-14 rounded-2xl bg-purple-100 flex items-center justify-center text-3xl mb-8">
+            🎨
+          </div>
+
+          <h3 class="text-2xl font-bold text-slate-900">
+            Classical Arts
+          </h3>
+
+          <p class="mt-5 text-slate-600 leading-relaxed">
+            Music, theatre, design and visual arts programs focused on
+            creativity and intellectual expression.
+          </p>
+
+          <a href="#"
+          class="inline-flex items-center gap-2 mt-8 font-bold text-emerald-700 hover:gap-4 transition-all">
+            Explore Program
+
+            <svg class="w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
+          </a>
+
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="bg-white p-8 rounded-4xl border border-slate-200 hover:shadow-2xl hover:-translate-y-1 transition-all duration-500 group">
+
+          <div class="w-14 h-14 rounded-2xl bg-blue-100 flex items-center justify-center text-3xl mb-8">
+            🌍
+          </div>
+
+          <h3 class="text-2xl font-bold text-slate-900">
+            Global Languages
+          </h3>
+
+          <p class="mt-5 text-slate-600 leading-relaxed">
+            Multilingual education designed to prepare students for
+            international collaboration and cultural fluency.
+          </p>
+
+          <a href="#"
+          class="inline-flex items-center gap-2 mt-8 font-bold text-emerald-700 hover:gap-4 transition-all">
+            Explore Program
+
+            <svg class="w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Learning Experience -->
+ <section class="bg-white py-20 overflow-hidden">
+    <div class="md:px-8 px-6 max-w-7xl">
+        <div class="grid lg:grid-cols-2 gap-18 items-center">
+            <!-- LEFT IMAGE -->
+             <div class="group relative">
+                <div class="overflow-hidden rounded-3xl shadow-2xl">
+                    <img 
+                    src="" 
+                    alt=""
+                    class="w-full h-[650px] object-cover group-hover:scale-105 transition duration-500">
+                </div>
+
+                <div class="absolute -bottom-10 -right-6 bg-white p-6 rounded-3xl shadow-2xl border border-slate-100 hidden md:block">
+
+                    <p class="text-slate-500 text-sm mb-2">
+                      Student Innovation Rate
+                    </p>
+                
+                    <h3 class="text-4xl font-bold text-emerald-700">
+                      98%
+                    </h3>
+
+                </div>
+            </div>
+
+            <!-- RIGHT CONTENT -->
+             <div>
+                <p class="uppercase tracking-[0.3em] text-sm font-bold text-emerald-700 mb-6">Learning Experience</p>
+                <h2 class="text-slate-900 font-bold text-4xl leading-tight">Education Designed For The <span class="italic text-emerald-700"> Future</span></h2>
+                <p class="mt-8 text-lg leading-relaxed text-slate-600">
+                    At Starlight Academy, learning extends beyond traditional
+                    classrooms. Students engage in collaborative projects,
+                    innovation laboratories, leadership development and immersive
+                    global learning experiences that prepare them for a rapidly
+                    evolving world.</p>
+
+                <!-- Features -->
+                 <div class="mt-12 space-y-8">
+                    <div class="flex items-start gap-5">
+                     <div class="w-14 h-14 rounded-2xl bg-emerald-100 flex items-center justify-center text-2xl">💡</div>
+
+                      <div>
+                        <h3 class="text-2xl font-bold text-slate-900">
+                            Innovation First
+                        </h3>
+
+                        <p class="mt-2 text-slate-600 leading-relaxed">
+                         Students explore robotics, AI and engineering through
+                         hands-on practical experiences.
+                        </p>
+                      </div>
+
+                    </div>
+
+                    <div class="flex items-start gap-5">
+                     <div class="w-14 h-14 rounded-2xl bg-emerald-100 flex items-center justify-center text-2xl">🌍</div>
+
+                      <div>
+                        <h3 class="text-2xl font-bold text-slate-900">
+                            Global Exposure
+                        </h3>
+
+                        <p class="mt-2 text-slate-600 leading-relaxed">
+                         International collaborations and multicultural learning
+                         environments prepare students for worldwide impact.
+                        </p>
+                      </div>
+
+                    </div>
+
+                    <div class="flex items-start gap-5">
+                     <div class="w-14 h-14 rounded-2xl bg-emerald-100 flex items-center justify-center text-2xl">🚀</div>
+
+                      <div>
+                        <h3 class="text-2xl font-bold text-slate-900">
+                            Leadership Development
+                        </h3>
+
+                        <p class="mt-2 text-slate-600 leading-relaxed">
+                         Students build confidence, communication and critical
+                         thinking through leadership-centered programs.
+                        </p>
+                      </div>
+
+                    </div>
+                 </div>
+             </div>
+        </div>
+    </div>
+ </section>
+
+ <!-- STUDENT SUCCESS -->
+  <section class="py-20 bg-slate-50 overflow-hidden">
+    <div class="md:px-8 px-6 max-w-7xl mx-auto">
+        <div class="max-w-3xl mb-12">
+            <p class="uppercase tracking-[0.2em] text-emerald-700 font-bold text-sm mb-5">Student Success</p>
+            <h2 class="text-5xl font-bold text-slate-900 leading-tight">Outcomes That <span class="text-emerald-700 italic"> Speak For Themselves</span></h2>
+            <p class="mt-8 text-lg leading-relaxed text-slate-600">
+                Our programs are designed to prepare students for university,
+                leadership, entrepreneurship and meaningful contributions to a
+                rapidly evolving world.</p>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white p-8 rounded-4xl shadow-lg border border-emerald-300">
+                <h3 class="text-5xl font-bold text-emerald-700">98%</h3>
+                <p class="mt-3 font-medium text-slate-600">University Placement</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-4xl shadow-lg border border-emerald-300">
+                <h3 class="text-5xl font-bold text-emerald-700">45+</h3>
+                <p class="mt-3 font-medium text-slate-600">International Awards</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-4xl shadow-lg border border-emerald-300">
+                <h3 class="text-5xl font-bold text-emerald-700">120+</h3>
+                <p class="mt-3 font-medium text-slate-600">Research Projects</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-4xl shadow-lg border border-emerald-300">
+                <h3 class="text-5xl font-bold text-emerald-700">15</h3>
+                <p class="mt-3 font-medium text-slate-600">Global Partnerships</p>
+            </div>
+
+        </div>
+
+        <div class="bg-white border border-emerald-200 shadow-xl mt-5 p-10 md:p-12 rounded-4xl">
+            <div class="grid lg:grid-cols-2 items-center gap-10">
+                <!-- Left -->
+                <div>
+                    <h3 class="text-4xl font-bold text-slate-900 leading-tight">Turning Knowledge Into <span class="text-emerald-700 italic">Achievement</span></h3>
+                    <p class="mt-8 text-lg leading-relaxed text-slate-600">
+                     Through project-based learning, leadership development,
+                     innovation programs and global exposure, our students leave
+                     Starlight Academy prepared to thrive in higher education
+                     and beyond.</p>
+                </div>
+
+                <!-- RIGHT -->
+                <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100">
+                    <svg class="w-10 h-10 text-emerald-600 mb-6"
+                    fill="currentColor"viewBox="0 0 24 24">
+                    <path d="M6 6a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h3a3 3 0 0 1-3 3H5a1 1 0 1 0 0 2h1a5 5 0 0 0 5-5V8a2 2 0 0 0-2-2H6Zm9 0a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h3a3 3 0 0 1-3 3h-1a1 1 0 1 0 0 2h1a5 5 0 0 0 5-5V8a2 2 0 0 0-2-2h-3Z"/>
+                    </svg>
+                    <p class="text-slate-700 text-xl italic leading-relaxed ">
+                        “The STEM and leadership programs gave me the confidence, experience and mentorship I needed to gain admission into my dream university.”
+                    </p>
+
+                    <div class="mt-5">
+                        <h4 class="font-bold text-emerald-500">Daniel Morogun</h4>
+                        <p class="text-sm text-slate-700 font-bold uppercase tracking-widest">Alumni. Class Of 2023</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+  </section>
+
+<!-- APPLY CTA -->
+ <section class="bg-slate-200 py-20 overflow-hidden">
+    <!-- <div class="absolute top-10 left-0 text-[15rem] font-serif font-bold text-slate-200/40 select-none -z-0">PATHWAY</div> -->
+     <div class="max-w-7xl mx-auto px-6 md:px-8 relative">
+        <div class="max-w-3xl mx-auto text-center mb-16">
+            <h2 class="text-slate-900 font-bold text-4xl mb-5">The Starlight <span class="text-emerald-700 italic"> Pathway</span></h2>
+            <p class="text-slate-700 text-lg font-semibold">From curiosity in early years to mastery in senior levels, we guide students through a structured evolution of mind and character.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-7">
+            <div class="relative p-10 bg-white rounded-[48px] shadow-xl border border-slate-100 group">
+             <span class="absolute -top-6 left-10 bg-emerald-700 text-white w-12 h-12 flex items-center justify-center rounded-2xl font-bold text-xl shadow-lg shadow-emerald-100">01</span>
+             <h3 class="text-2xl font-bold text-slate-900 mt-4 mb-4 font-serif">Primary Foundation</h3>
+             <p class="text-slate-500 text-sm leading-relaxed mb-6">Focusing on literacy, numeracy, and emotional intelligence through play-based and forest-learning experiences.</p>
+             <ul class="space-y-3 text-xs font-bold text-slate-400 uppercase tracking-widest">
+              <li class="flex items-center gap-2 text-emerald-600"><span class="w-1.5 h-1.5 bg-emerald-600 rounded-full"></span> Nature Immersion</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-slate-300 rounded-full"></span> Logic Puzzles</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-slate-300 rounded-full"></span> Creative Arts</li>
+             </ul>
+            </div>
+
+            <div class="relative p-10 bg-white rounded-[48px] shadow-xl border border-slate-100 group">
+             <span class="absolute -top-6 left-10 bg-emerald-700 text-white w-12 h-12 flex items-center justify-center rounded-2xl font-bold text-xl shadow-lg shadow-emerald-100">02</span>
+             <h3 class="text-2xl font-bold text-slate-900 mt-4 mb-4 font-serif">Middle Exploration</h3>
+             <p class="text-slate-500 text-sm leading-relaxed mb-6">Students begin specialized tracks in Robotics, Debate, and Environmental Science to discover their unique strengths.</p>
+             <ul class="space-y-3 text-xs font-bold text-slate-400 uppercase tracking-widest">
+              <li class="flex items-center gap-2 text-emerald-600"><span class="w-1.5 h-1.5 bg-emerald-600 rounded-full"></span> STEM Lab Access</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-slate-300 rounded-full"></span> Global Languages</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-slate-300 rounded-full"></span> Public Speaking</li>
+             </ul>
+            </div>
+
+            <div class="relative p-10 bg-white rounded-[48px] shadow-xl border border-slate-100 group">
+             <span class="absolute -top-6 left-10 bg-emerald-700 text-white w-12 h-12 flex items-center justify-center rounded-2xl font-bold text-xl shadow-lg shadow-emerald-100">03</span>
+             <h3 class="text-2xl font-bold text-slate-900 mt-4 mb-4 font-serif">Senior Mastery</h3>
+             <p class="text-slate-500 text-sm leading-relaxed mb-6">Preparation for global universities with a focus on leadership projects, AI research, and classical internships.</p>
+             <ul class="space-y-3 text-xs font-bold text-slate-400 uppercase tracking-widest">
+              <li class="flex items-center gap-2 text-emerald-600"><span class="w-1.5 h-1.5 bg-emerald-600 rounded-full"></span> University Bridge</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-slate-300 rounded-full"></span> Leadership Residence</li>
+              <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-slate-300 rounded-full"></span> Advanced STEM</li>
+             </ul>
+            </div>
+        </div>
+     </div>
+ </section>
+
+ <section class="py-18 bg-white">
+    <div class="max-w-7xl mx-auto px-6 md:px-8 py-14 pt-5">
+        <div class="bg-slate-700 rounded-2xl">
+            <img src="" alt="">
+            <div class="relative mx-auto z-10 max-w-3xl">
+                <h2 class="text-4xl md:text-6xl font-bold text-white mb-8 leading-tight px-4">Ready to join the <span class="text-emerald-400 italic">Next Generation</span> of Leaders?</h2>
+                <p class="text-emerald-100/80 text-lg mb-12 px-4">Applications for the 2026 academic year are now open. Secure your child's place in a community that values both tradition and the future.</p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-6 px-4">
+          <a href="#" class="w-full sm:w-auto bg-emerald-500 hover:bg-emerald-400 text-slate-900 px-10 py-5 rounded-xl font-bold transition-all shadow-xl shadow-emerald-500/20 text-lg">Apply for Admission</a>
+          <a href="#" class="w-full sm:w-auto border-2 border-white/30 hover:border-white text-white px-10 py-5 rounded-xl font-bold transition-all text-lg flex items-center justify-center gap-2">
+            Download Prospectus
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+          </a>
+        </div>
+
+            </div>
+        </div>
+
+    </div>
+ </section>
+  
+<script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+</body>
+</html>

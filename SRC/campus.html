@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starlight Academy | Campus Life</title>
+    <link rel="stylesheet" href="./output.css">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+</head>
+<body>
+    <!-- NAVBAR -->
+<nav class="fixed top-0 left-0 z-50 w-full border-b border-slate-200 bg-white/90 backdrop-blur-md">
+  
+  <div class="max-w-7xl flex flex-wrap items-center justify-between mx-auto px-6 py-4 md:px-8">
+
+    <!-- Logo -->
+    <a href="../index.html" class="flex items-center gap-3">
+
+      <div class="w-9 h-9 rounded-xl bg-emerald-700 flex items-center justify-center shadow-lg shadow-emerald-200">
+        <span class="text-white font-bold text-sm">S</span>
+      </div>
+
+      <span class="text-xl md:text-2xl font-bold font-serif text-slate-900 whitespace-nowrap">
+        Starlight Academy
+      </span>
+
+    </a>
+
+    <!-- Right Side -->
+    <div class="flex items-center gap-3 md:order-2">
+
+      <!-- Portal Button -->
+      <button
+        type="button"
+        class="hidden md:block bg-emerald-700 hover:bg-emerald-800 text-white px-5 py-2.5 rounded-xl font-semibold transition-all duration-300 shadow-lg shadow-emerald-100"><a href="./SRC/portal.html">Portal Login</a>
+      </button>
+
+      <!-- Hamburger -->
+      <button
+        data-collapse-toggle="navbar-sticky"
+        type="button"
+        class="inline-flex items-center justify-center w-10 h-10 lg:hidden text-slate-700 rounded-xl hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-emerald-300"
+        aria-controls="navbar-sticky" aria-expanded="false">
+
+        <span class="sr-only">Open main menu</span>
+
+        <svg
+          class="w-7 h-7"
+          aria-hidden="true"
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24">
+          <path
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-width="2"
+            d="M5 7h14M5 12h14M5 17h14"/>
+        </svg>
+
+      </button>
+
+    </div>
+
+    <!-- Nav Links -->
+    <div
+      class="items-center justify-between hidden w-full lg:flex lg:w-auto lg:order-1"
+      id="navbar-sticky">
+
+      <ul
+        class="flex flex-col p-4 mt-4 font-medium border border-slate-200 rounded-3xl bg-white  lg:shadow-none lg:flex-row lg:items-center lg:gap-10 lg:p-0 lg:mt-0 lg:border-0 lg:bg-transparent">
+
+        <li>
+          <a
+            href="../index.html"
+            class="block py-2 px-3 text-slate-600 hover:text-emerald-700 font-semibold lg:p-0" aria-current="page">
+            Home
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="./programs.html"
+            class="block py-2 px-3 text-slate-600 hover:text-emerald-700 transition-colors lg:p-0">
+            Programs
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="./admissions.html"
+            class="block py-2 px-3 text-slate-600 hover:text-emerald-700 transition-colors lg:p-0">
+            Admissions
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="./campus.html"
+            class="block py-2 px-3 text-emerald-700 transition-colors lg:p-0">
+            Campus Life
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
+
+</nav>
+
+<section id="campus-hero" class="pt-32 pb-16 bg-white relative">
+  <div class="max-w-7xl mx-auto px-6 md:px-8">
+    <div class="grid lg:grid-cols-12 gap-12 items-end">
+      
+      <div class="lg:col-span-7">
+        <span class="text-emerald-700 font-bold uppercase tracking-[0.3em] text-xs block mb-4">Ecosystem & Culture</span>
+        <h1 class="text-5xl md:text-6xl font-bold text-slate-900 leading-tight">
+          Life Inside Our <br><span class="text-emerald-700 italic font-serif font-normal">Living Campus</span>
+        </h1>
+        <p class="mt-6 text-lg text-slate-600 leading-relaxed max-w-xl">
+          Education here flows far beyond four walls. Discover a balanced world of rigorous innovation, vast natural exploration, and a culture built on genuine, lifelong camaraderie.
+        </p>
+      </div>
+
+      <div class="lg:col-span-5 grid grid-cols-3 gap-6 lg:pl-12 pb-2">
+        <div>
+          <p class="text-4xl font-bold text-slate-900 font-serif">25+</p>
+          <p class="text-[11px] text-slate-400 font-bold uppercase tracking-wider mt-1">Active Clubs</p>
+        </div>
+        <div>
+          <p class="text-4xl font-bold text-slate-900 font-serif">15</p>
+          <p class="text-[11px] text-slate-400 font-bold uppercase tracking-wider mt-1">Annual Traditions</p>
+        </div>
+        <div>
+          <p class="text-4xl font-bold text-slate-900 font-serif">500+</p>
+          <p class="text-[11px] text-slate-400 font-bold uppercase tracking-wider mt-1">Student Community</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="featured-experience" class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-6 md:px-8">
+    <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+      
+      <div class="lg:col-span-7 h-[550px] rounded-[3rem] overflow-hidden shadow-2xl shadow-slate-200 bg-slate-100 group">
+        <img src="./SRC/images/campus-anchor.jpg" alt="Life Beyond Academics" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-102">
+      </div>
+
+      <div class="lg:col-span-5">
+        <span class="text-emerald-700 font-bold uppercase tracking-[0.3em] text-xs">The Human Core</span>
+        <h2 class="text-4xl font-serif font-bold text-slate-900 mt-3 mb-6">Life Beyond Academics</h2>
+        <p class="text-slate-600 text-sm leading-relaxed mb-8">
+          Growth requires spaces to disconnect, test limits, and discover voice. Our student lifecycle integrates four core pillars to build versatile global citizens.
+        </p>
+        
+        <div class="space-y-4">
+          <div class="flex items-center gap-4 p-3 hover:bg-slate-50 rounded-2xl transition-colors">
+            <div class="w-10 h-10 rounded-xl bg-emerald-50 flex items-center justify-center text-emerald-700 font-bold text-sm">⚽</div>
+            <div>
+              <h4 class="text-sm font-bold text-slate-900">Holistic Sports & Wilderness</h4>
+            </div>
+          </div>
+          <div class="flex items-center gap-4 p-3 hover:bg-slate-50 rounded-2xl transition-colors">
+            <div class="w-10 h-10 rounded-xl bg-emerald-50 flex items-center justify-center text-emerald-700 font-bold text-sm">🎨</div>
+            <div>
+              <h4 class="text-sm font-bold text-slate-900">Creative Arts & Media Expansion</h4>
+            </div>
+          </div>
+          <div class="flex items-center gap-4 p-3 hover:bg-slate-50 rounded-2xl transition-colors">
+            <div class="w-10 h-10 rounded-xl bg-emerald-50 flex items-center justify-center text-emerald-700 font-bold text-sm">🏛️</div>
+            <div>
+              <h4 class="text-sm font-bold text-slate-900">Global Leadership Discourse</h4>
+            </div>
+          </div>
+          <div class="flex items-center gap-4 p-3 hover:bg-slate-50 rounded-2xl transition-colors">
+            <div class="w-10 h-10 rounded-xl bg-emerald-50 flex items-center justify-center text-emerald-700 font-bold text-sm">🤝</div>
+            <div>
+              <h4 class="text-sm font-bold text-slate-900">Community Impact Initiatives</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="activities" class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-6 md:px-8">
+    
+    <div class="max-w-3xl mb-16">
+      <p class="text-emerald-700 font-bold uppercase tracking-[0.3em] text-xs mb-4">Enrichment Hubs</p>
+      <h2 class="text-4xl font-serif font-bold text-slate-900">Co-Curricular Exploration</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      
+      <div class="bg-slate-50 rounded-[2.5rem] border overflow-hidden flex flex-col justify-between group hover:border-emerald-500/30 hover:bg-white hover:shadow-2xl hover:shadow-slate-200/60 transition-all duration-300">
+        <div>
+          <div class="h-80 overflow-hidden relative bg-slate-200">
+            <img src="./SRC/images/robotics-club.jpg" alt="STEM Club" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute top-4 left-4 w-10 h-10 bg-slate-900/80 backdrop-blur-md text-white rounded-xl flex items-center justify-center text-lg">🤖</div>
+          </div>
+          <div class="p-6">
+            <h4 class="text-xl font-bold text-slate-900 mb-4">STEM & Innovation</h4>
+            <ul class="space-y-2.5 text-xs text-slate-600">
+              <li>▪ VEX Robotics Lab</li>
+              <li>▪ Coding & Hackathon Society</li>
+              <li>▪ Ethical AI Sandbox</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-slate-50 rounded-[2.5rem] border border-slate-100 overflow-hidden flex flex-col justify-between group hover:border-emerald-500/30 hover:bg-white hover:shadow-2xl hover:shadow-slate-200/60 transition-all duration-300">
+        <div>
+          <div class="h-80 overflow-hidden relative bg-slate-200">
+            <img src="./SRC/images/music-arts.jpg" alt="Creative Arts" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute top-4 left-4 w-10 h-10 bg-slate-900/80 backdrop-blur-md text-white rounded-xl flex items-center justify-center text-lg">🎨</div>
+          </div>
+          <div class="p-6">
+            <h4 class="text-xl font-bold text-slate-900 mb-4">Creative Arts</h4>
+            <ul class="space-y-2.5 text-xs text-slate-600">
+              <li>▪ Digital Music Production</li>
+              <li>▪ Forest Studio Fine Arts</li>
+              <li>▪ UI/UX & Graphic Design</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-slate-50 rounded-[2.5rem] border border-slate-100 overflow-hidden flex flex-col justify-between group hover:border-emerald-500/30 hover:bg-white hover:shadow-2xl hover:shadow-slate-200/60 transition-all duration-300">
+        <div>
+          <div class="h-80 overflow-hidden relative bg-slate-200">
+            <img src="./SRC/images/debate-leadership.jpg" alt="Leadership" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute top-4 left-4 w-10 h-10 bg-slate-900/80 backdrop-blur-md text-white rounded-xl flex items-center justify-center text-lg">🏛️</div>
+          </div>
+          <div class="p-6">
+            <h4 class="text-xl font-bold text-slate-900 mb-4">Global Leadership</h4>
+            <ul class="space-y-2.5 text-xs text-slate-600">
+              <li>▪ World Debate Society</li>
+              <li>▪ Model United Nations</li>
+              <li>▪ Entrepreneurship Incubator</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-slate-50 rounded-[2.5rem] border border-slate-100 overflow-hidden flex flex-col justify-between group hover:border-emerald-500/30 hover:bg-white hover:shadow-2xl hover:shadow-slate-200/60 transition-all duration-300">
+        <div>
+          <div class="h-80 overflow-hidden relative bg-slate-200">
+            <img src="./SRC/images/climbing-sport.jpg" alt="Athletics" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute top-4 left-4 w-10 h-10 bg-slate-900/80 backdrop-blur-md text-white rounded-xl flex items-center justify-center text-lg">🧭</div>
+          </div>
+          <div class="p-6">
+            <h4 class="text-xl font-bold text-slate-900 mb-2">Resilience & Sport</h4>
+            <p class="text-[10px] text-slate-400 font-semibold uppercase tracking-wider mb-3">50-Acre Terrain</p>
+            <ul class="space-y-2.5 text-xs text-slate-600">
+              <li>▪ Alpine & Rock Climbing</li>
+              <li>▪ Tactical Orienteering</li>
+              <li>▪ Competitive Fencing & Rowing</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="py-24 bg-slate-50 border-t border-b border-slate-100">
+  <div class="max-w-7xl mx-auto px-6 md:px-8">
+
+    <div class="text-center max-w-3xl mx-auto mb-16">
+      <span class="uppercase tracking-[0.3em] text-emerald-700 font-bold text-xs">The Mosaic</span>
+      <h2 class="text-4xl font-serif font-bold text-slate-900 mt-2">Life Around Campus</h2>
+    </div>
+
+    <div class="space-y-6">
+      
+      <div class="grid md:grid-cols-12 gap-6">
+        <div class="md:col-span-4 h-96 rounded-[2.5rem] overflow-hidden shadow-xs hover:shadow-xl transition-all duration-500 bg-slate-200">
+          <img src="./SRC/images/gallery1.jpg" alt="Campus Life" class="h-full w-full object-cover hover:scale-105 transition-transform duration-500">
+        </div>
+        <div class="md:col-span-8 h-96 rounded-[2.5rem] overflow-hidden shadow-xs hover:shadow-xl transition-all duration-500 bg-slate-200">
+          <img src="./SRC/images/gallery2.jpg" alt="Campus Life" class="h-full w-full object-cover hover:scale-105 transition-transform duration-500">
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-12 gap-6">
+        <div class="md:col-span-8 h-96 rounded-[2.5rem] overflow-hidden shadow-xs hover:shadow-xl transition-all duration-500 bg-slate-200">
+          <img src="./SRC/images/gallery3.jpg" alt="Campus Life" class="h-full w-full object-cover hover:scale-105 transition-transform duration-500">
+        </div>
+        <div class="md:col-span-4 h-96 rounded-[2.5rem] overflow-hidden shadow-xs hover:shadow-xl transition-all duration-500 bg-slate-200">
+          <img src="./SRC/images/gallery4.jpg" alt="Campus Life" class="h-full w-full object-cover hover:scale-105 transition-transform duration-500">
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="h-80 rounded-[2.5rem] overflow-hidden shadow-xs hover:shadow-xl transition-all duration-500 bg-slate-200">
+          <img src="./SRC/images/gallery5.jpg" alt="Campus Life" class="h-full w-full object-cover hover:scale-105 transition-transform duration-500">
+        </div>
+        <div class="h-80 rounded-[2.5rem] overflow-hidden shadow-xs hover:shadow-xl transition-all duration-500 bg-slate-200">
+          <img src="./SRC/images/gallery6.jpg" alt="Campus Life" class="h-full w-full object-cover hover:scale-105 transition-transform duration-500">
+        </div>
+        <div class="h-80 rounded-[2.5rem] overflow-hidden shadow-xs hover:shadow-xl transition-all duration-500 bg-slate-200">
+          <img src="./SRC/images/gallery7.jpg" alt="Campus Life" class="h-full w-full object-cover hover:scale-105 transition-transform duration-500">
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section id="testimonials" class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-6 md:px-8">
+    
+    <div class="max-w-3xl mb-16">
+      <p class="text-emerald-700 font-bold uppercase tracking-[0.3em] text-xs mb-4">First-Hand Narratives</p>
+      <h2 class="text-4xl font-serif font-bold text-slate-900">Student Voices</h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      
+      <div class="bg-slate-50 p-8 md:p-10 rounded-[2.5rem] border border-slate-100 flex flex-col justify-between">
+        <p class="text-slate-700 text-sm italic leading-relaxed">
+          "Debate club helped me discover absolute confidence. Arguing multiple worldviews inside competitive formats completely redefined how I plan my future goals."
+        </p>
+        <div class="mt-8 pt-6 border-t border-slate-200/60 flex items-center gap-3">
+          <div class="w-8 h-8 rounded-full bg-slate-300"></div>
+          <div>
+            <h5 class="text-xs font-bold text-slate-900">Sarah M.</h5>
+            <p class="text-[10px] text-slate-400 uppercase font-semibold">Senior Student</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-slate-50 p-8 md:p-10 rounded-[2.5rem] border border-slate-100 flex flex-col justify-between">
+        <p class="text-slate-700 text-sm italic leading-relaxed">
+          "The sports science trackers we use during wilderness expeditions completely changed my perspective on resilience. Training here relies heavily on genuine teamwork."
+        </p>
+        <div class="mt-8 pt-6 border-t border-slate-200/60 flex items-center gap-3">
+          <div class="w-8 h-8 rounded-full bg-slate-300"></div>
+          <div>
+            <h5 class="text-xs font-bold text-slate-900">Daniel K.</h5>
+            <p class="text-[10px] text-slate-400 uppercase font-semibold">Grade 11 Student</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-slate-50 p-8 md:p-10 rounded-[2.5rem] border border-slate-100 flex flex-col justify-between">
+        <p class="text-slate-700 text-sm italic leading-relaxed">
+          "Having direct access to professional MIDI mixing platforms allowed me to score an original indie theater play while managing my engineering projects flawlessly."
+        </p>
+        <div class="mt-8 pt-6 border-t border-slate-200/60 flex items-center gap-3">
+          <div class="w-8 h-8 rounded-full bg-slate-300"></div>
+          <div>
+            <h5 class="text-xs font-bold text-slate-900">Elena R.</h5>
+            <p class="text-[10px] text-slate-400 uppercase font-semibold">Grade 12 Student</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="traditions" class="py-24 bg-slate-50 border-t border-slate-100">
+  <div class="max-w-7xl mx-auto px-6 md:px-8">
+    
+    <div class="max-w-3xl mb-16">
+      <p class="text-emerald-700 font-bold uppercase tracking-[0.3em] text-xs mb-4">The Academic Year</p>
+      <h2 class="text-4xl font-serif font-bold text-slate-900">Events & Traditions</h2>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      
+      <div class="bg-white rounded-3xl p-5 border border-slate-100 shadow-xs group">
+        <div class="h-40 rounded-2xl overflow-hidden bg-slate-100 mb-5">
+          <img src="./SRC/images/event1.jpg" alt="Inter-House Sports" class="w-full h-full object-cover group-hover:scale-103 transition-transform duration-500">
+        </div>
+        <span class="text-[9px] font-bold tracking-widest text-emerald-700 uppercase bg-emerald-50 px-2.5 py-1 rounded-sm">Autumn Term</span>
+        <h4 class="font-bold text-slate-900 mt-3 mb-1 text-sm">Inter-House Tournaments</h4>
+        <p class="text-slate-500 text-xs leading-relaxed">High-energy athletic, strategy, and esports formats across brackets.</p>
+      </div>
+
+      <div class="bg-white rounded-3xl p-5 border border-slate-100 shadow-xs group">
+        <div class="h-40 rounded-2xl overflow-hidden bg-slate-100 mb-5">
+          <img src="./SRC/images/event2.jpg" alt="Cultural Day" class="w-full h-full object-cover group-hover:scale-103 transition-transform duration-500">
+        </div>
+        <span class="text-[9px] font-bold tracking-widest text-emerald-700 uppercase bg-emerald-50 px-2.5 py-1 rounded-sm">Winter Term</span>
+        <h4 class="font-bold text-slate-900 mt-3 mb-1 text-sm">Global Cultural Gala</h4>
+        <p class="text-slate-500 text-xs leading-relaxed">Showcasing international culinary art, traditional wear, and multi-media arts.</p>
+      </div>
+
+      <div class="bg-white rounded-3xl p-5 border border-slate-100 shadow-xs group">
+        <div class="h-40 rounded-2xl overflow-hidden bg-slate-100 mb-5">
+          <img src="./SRC/images/event3.jpg" alt="Science Fair" class="w-full h-full object-cover group-hover:scale-103 transition-transform duration-500">
+        </div>
+        <span class="text-[9px] font-bold tracking-widest text-emerald-700 uppercase bg-emerald-50 px-2.5 py-1 rounded-sm">Spring Term</span>
+        <h4 class="font-bold text-slate-900 mt-3 mb-1 text-sm">The Innovation Exposition</h4>
+        <p class="text-slate-500 text-xs leading-relaxed">Students present live algorithmic solutions, hardware builds, and fine art books.</p>
+      </div>
+
+      <div class="bg-white rounded-3xl p-5 border border-slate-100 shadow-xs group">
+        <div class="h-40 rounded-2xl overflow-hidden bg-slate-100 mb-5">
+          <img src="./SRC/images/event4.jpg" alt="Graduation" class="w-full h-full object-cover group-hover:scale-103 transition-transform duration-500">
+        </div>
+        <span class="text-[9px] font-bold tracking-widest text-emerald-700 uppercase bg-emerald-50 px-2.5 py-1 rounded-sm">Summer Term</span>
+        <h4 class="font-bold text-slate-900 mt-3 mb-1 text-sm">Commencement Ceremony</h4>
+        <p class="text-slate-500 text-xs leading-relaxed">Our formal forest amphitheater send-off for outbound graduating senior students.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="py-28 bg-white relative">
+  <div class="max-w-5xl mx-auto px-6 text-center relative z-10">
+    <span class="text-emerald-700 font-bold uppercase tracking-[0.3em] text-xs">Experience Starlight</span>
+    <h2 class="text-4xl md:text-5xl font-serif font-bold text-slate-900 mt-4 mb-6">
+      Ready to Discover Our <span class="text-emerald-700 italic">Ecosystem?</span>
+    </h2>
+    <p class="text-slate-600 text-sm leading-relaxed max-w-xl mx-auto mb-10">
+      Private, guided campus tours run on scheduled weekly rosters during academic terms. Initiate your digital admissions inquiry to secure your slot.
+    </p>
+    
+    <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+      <a href="./admissions.html#apply" class="w-full sm:w-auto bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs uppercase tracking-widest px-8 py-4 rounded-xl shadow-xl shadow-emerald-700/10 transition-colors duration-300">
+        Apply Now
+      </a>
+      <a href="./admissions.html#journey" class="w-full sm:w-auto bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-widest px-8 py-4 rounded-xl transition-colors duration-300">
+        Schedule a Visit
+      </a>
+    </div>
+  </div>
+</section> 
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+</body>
+</html>
